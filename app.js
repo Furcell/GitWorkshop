@@ -1,1 +1,1 @@
-console.log('Hello Git'git help -a' and 'git help -g' list available subcommands and some);
+console.log('Hello World Git!');
